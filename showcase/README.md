@@ -7,6 +7,7 @@
 - https://animejs.com/
 - Three.JS
 - Reveal.js
+- anime.js
 - GSAP -https://gsap.com/docs/v3/Installation/guides/Club%20GSAP%20&%20Vercel/
 - https://r3f.docs.pmnd.rs/getting-started/introduction
 - You can use AI to build awesome slides - https://r3f-3d-slideshow.vercel.app/
