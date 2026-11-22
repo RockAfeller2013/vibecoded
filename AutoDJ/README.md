@@ -5,3 +5,4 @@ PWA App, connect to Ember via API and auto fade music, and add scratching and ot
 - https://autodj.online/
 - https://github.com/byronxu99/AutoDJ
 - Use Mixx Features
+- https://huggingface.co/spaces/malteos/auto-dj
