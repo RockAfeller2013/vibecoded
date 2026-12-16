@@ -20,6 +20,7 @@
 - https://github.com/penecho/penecho
 - https://gamma.app/pricing
 - https://animejs.com/documentation/adapters/threejs-adapter/threejs-instanced-and-batched-meshes
+- https://www.linkedin.com/posts/dima-bilous_four-months-of-making-videos-in-claude-code-share-7538617142565322754-jmyc/?utm_source=share&utm_medium=member_ios&rcm=ACoAAADYqlEBFhWq_nhEp3BtPb1m0UqSgw4MxKI
 - 
 ## JavaScript Libaraies 
 
