@@ -1,0 +1,13 @@
+{
+  "title": "Docs Wiki",
+  "items": [
+    {
+      "folder": "Getting Started",
+      "files": [
+        "How-to-Use.md",
+        "Sample-Screen-Recording.md",
+        "Sample-Recording.webm"
+      ]
+    }
+  ]
+}
