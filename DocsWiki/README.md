@@ -36,6 +36,10 @@ A frontend-only documentation wiki. It displays Markdown, MHT and video files in
 
 ## Run locally
 
+Simply Save the Wiki Folder on your Computer then open the index.html inside a browser, then click Open Local Folder, top right.
+
+Or you can move it to a NAS with WWWW enabled or run a local web server.
+
 From the folder that contains `index.html` (requires Python 3):
 
 ```bash
