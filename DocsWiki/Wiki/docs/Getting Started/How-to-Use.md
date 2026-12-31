@@ -108,6 +108,16 @@ flowchart TD
   A[Azure DevOps] --> B[Build] --> C[Deploy] --> D[IIS]
 ```
 
+## Table example
+
+| Name       | Role                  | Department    | Status |
+|------------|-----------------------|---------------|--------|
+| John Smith | Security Engineer     | IT Security   | Active |
+| Jane Doe   | Systems Administrator | Infrastructure| Active |
+| Mark Brown | Network Engineer      | Networking    | Inactive |
+| Sarah Lee  | Cloud Architect       | Cloud         | Active |
+
+
 > Replace all placeholders. Never paste credentials, access tokens or sensitive production data into documentation.
 
 
