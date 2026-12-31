@@ -1,5 +1,30 @@
 # Docs Wiki
 
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/05822d64-1338-4acf-bac8-8f40d853b67d" />
+
+
+Get Started with Docs Wiki
+
+Your documentation. Your computer. Your control.
+
+Getting started is simple. Download and save the Docs Wiki folder anywhere on your computer, then open index.html in your preferred web browser.
+
+Open Docs Wiki – Launch index.html in your browser.
+
+Connect your documentation – Click Open Local Folder in the top-right corner and select your local docs folder.
+
+Create and edit documentation – Write, edit and organise your documentation using Markdown files directly on your computer.
+
+Add step-by-step instructions – Upload Windows Steps Recorder files or use the built-in Record feature in the top-right corner to capture your screen and turn your actions into visual instructions.
+
+Document as you work
+
+Create technical guides, IT procedures, troubleshooting instructions and knowledge-base articles with screenshots and step-by-step recordings.
+
+No server. No database. No subscriptions. Just open, document and save.
+
+# Introduction
+
 A frontend-only documentation wiki. It displays Markdown, MHT and video files in the browser, with no backend or build step.
 
 > **Warning:** A GitHub Pages site from a public repository is visible to everyone, and so are the repository files. Never commit passwords, keys, tokens, patient or customer data, or confidential company information. Check screenshots, recordings and MHT files before you push them.
