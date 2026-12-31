@@ -1,62 +1,142 @@
-1. Core business platforms
-Acronym	System	Purpose
-CRM	Customer Relationship Management	Customers, leads, sales and opportunities
-ERP	Enterprise Resource Planning	Finance, procurement, inventory and operations
-CMS	Content Management System	Website, digital content and publishing
-ITSM	IT Service Management	IT support, incidents, changes and service requests
-HRMS / HRIS	Human Resource Management	Employees, payroll, recruitment and HR
-HCM	Human Capital Management	Workforce management, talent and development
-BPM	Business Process Management	Business workflows and process automation
-ECM	Enterprise Content Management	Documents, records and information management
-DMS	Document Management System	Document storage, versioning and collaboration
-EAM	Enterprise Asset Management	Physical assets, maintenance and lifecycle
-SCM	Supply Chain Management	Suppliers, logistics and inventory
-WMS	Warehouse Management System	Warehouse operations and stock control
-POS	Point of Sale	Retail transactions and payments
-PIM	Product Information Management	Product catalogues and product data
-CPQ	Configure, Price, Quote	Product configuration, pricing and quotations
-CLM	Contract Lifecycle Management	Contract creation, approval and renewals
+# Docs Wiki
 
-2. Finance and commercial systems
-Acronym	System	Purpose
-FMS	Financial Management System	Financial operations and reporting
-AP	Accounts Payable	Supplier payments
-AR	Accounts Receivable	Customer invoicing and collections
-FP&A	Financial Planning & Analysis	Budgeting, forecasting and financial planning
-T&E	Travel and Expense Management	Employee expenses and reimbursements
-BI	Business Intelligence	Business reporting and dashboards
-EPM	Enterprise Performance Management	Financial and operational performance
+A frontend-only documentation wiki. It displays Markdown, MHT and video files in the browser, with no backend or build step.
 
-CMDB	Configuration Management Database	IT assets, services and dependencies
-Enterise Asset Management
-Acronym	System	Purpose
-ITAM	IT Asset Management	Hardware and software asset lifecycle
-SAM	Software Asset Management	Software licensing and compliance
+> **Warning:** A GitHub Pages site from a public repository is visible to everyone, and so are the repository files. Never commit passwords, keys, tokens, patient or customer data, or confidential company information. Check screenshots, recordings and MHT files before you push them.
 
-CDP	Customer Data Platform	Consolidated customer data
-CMS
-ContentPPM
-Projects
-CRM
-Customers
+## Features
 
-ERP
-Finance
+- Markdown pages with Mermaid diagrams
+- Visual (Quill) and source editing
+- Sidebar search across filenames and page text
+- MHT viewing and conversion (experimental)
+- WebM/MP4 playback
+- Screen recorder with optional shared audio and microphone
+- Dark mode
 
-HRMS
-Employees
+## Project structure
 
-Business domain	Primary platform
-1	Customer management	CRM
-2	Enterprise operations	ERP
-3	Finance	FMS
-4	Human resources	HRMS
-5	IT service management	ITSM
-6	Asset management	ITAM / EAM
-7	Identity management	IAM / IGA
-9	Governance and compliance	GRC
-10	Document management	ECM / DMS
-11	Project management	PPM
-12	Business intelligence	BI
-13	Marketing and sales	MAP / CPQ
-15	Knowledge management	KMS
+```text
+.
+├── index.html
+├── navigation.json          # Menu for the published site
+├── README.md
+├── .nojekyll                # Keeps GitHub from converting .md files
+├── css/wiki.css
+├── js/app.js
+├── js/mht.js
+└── docs/
+    └── Getting Started/
+        ├── How-to-Use.md
+        ├── Sample-Screen-Recording.md
+        └── Sample-Recording.webm
+```
+
+`Sample-Recording.webm` is a synthetic demo clip, not a real screen capture.
+
+## Run locally
+
+From the folder that contains `index.html` (requires Python 3):
+
+```bash
+python -m http.server 8000
+```
+
+Open <http://localhost:8000> in Chrome or Edge. Opening `index.html` by double-clicking it will not load the menu.
+
+## Publish to GitHub Pages
+
+Extract the ZIP first. `index.html` must be at the **top level** of the repository, so upload what is *inside* `Wiki/`, not the `Wiki` folder itself.
+
+Use **Option A or Option B**, then follow **Turn on GitHub Pages**.
+
+### Option A: GitHub website (drag and drop)
+
+1. Sign in to GitHub and select **+** > **New repository**.
+2. Enter a name (for example `docs-wiki`), choose **Public**, tick **Add a README file**, and select **Create repository**.
+3. Select **Add file** > **Upload files**.
+4. Open your `Wiki` folder, select everything inside it, and drag it onto the page. This replaces the starter README with this one.
+5. Select **Commit changes**.
+6. If `.nojekyll` is not in the file list (hidden files can be skipped), select **Add file** > **Create new file**, name it `.nojekyll`, leave it empty, and commit.
+7. Check that the repository's first page shows `index.html`, `navigation.json`, `css`, `js` and `docs`.
+
+### Option B: Git command line
+
+1. On GitHub, create a **Public** repository. Do **not** add a README, licence or `.gitignore`.
+2. Open a terminal inside the `Wiki` folder.
+3. Check that `.nojekyll` is there (it is a hidden file). If it is missing, create it.
+
+   Windows PowerShell:
+
+   ```powershell
+   New-Item .nojekyll -ItemType File
+   ```
+
+   macOS or Linux:
+
+   ```bash
+   touch .nojekyll
+   ```
+
+4. Commit and push, replacing `YOUR-USERNAME` and `YOUR-REPO`:
+
+   ```bash
+   git init
+   git add .
+   git commit -m "Initial Docs Wiki"
+   git branch -M main
+   git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPO.git
+   git push -u origin main
+   ```
+
+If Git asks who you are, run these with your own details, then repeat the commit and the commands after it:
+
+```bash
+git config --global user.name "Your Name"
+git config --global user.email "you@example.com"
+```
+
+### Turn on GitHub Pages
+
+1. In the repository, open **Settings** > **Pages**.
+2. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
+3. Choose branch **main** and folder **/ (root)**, then select **Save**.
+4. Wait a few minutes, then open `https://YOUR-USERNAME.github.io/YOUR-REPO/`.
+
+> Choose **/ (root)**, not **/docs**. The `docs` folder here holds wiki content, not the website.
+
+### Why `.nojekyll`?
+
+GitHub Pages normally processes files with Jekyll, which can turn `.md` files into HTML pages. This wiki needs the original Markdown files, and `.nojekyll` turns that processing off.
+
+## Add or update pages
+
+The published site cannot save changes back to GitHub.
+
+1. Add or edit files under `docs/<folder>/`.
+2. Add new folders and filenames to `navigation.json`. Names are case-sensitive.
+3. Commit and push, or upload through the website.
+
+To edit with the wiki itself, select **Open Local Folder**, choose the `docs` folder of your local copy, edit and save, then push the changes. For a new recording, commit both the `.webm` file and the updated page.
+
+## Troubleshooting
+
+| Problem | Check |
+|---|---|
+| Site shows 404 | `index.html` is at the top level, Pages uses `main` and `/ (root)`, and deployment has finished |
+| "Unable to load page" | The names in `navigation.json` match exactly, and `.nojekyll` exists |
+| Old content appears | Wait for deployment, then hard refresh (Ctrl+F5, or Cmd+Shift+R on macOS) |
+| Styles or editor missing | Your network allows `cdn.jsdelivr.net` |
+| Cannot open folder or record | Use Chrome or Edge over HTTPS or localhost, and allow the permissions |
+
+## Limitations
+
+- No server-side saving or authentication.
+- Internet access is needed for Bootstrap, Quill, Marked, DOMPurify, Turndown and Mermaid.
+- The local folder view reads files up to two folder levels deep.
+- System audio support depends on the browser, operating system and shared source.
+- Back up MHT files before editing them.
+
+## Hosting on IIS instead
+
+Enable Static Content, set `index.html` as the default document, and add MIME types as needed: `.md` = `text/markdown`, `.webm` = `video/webm`, `.mht` and `.mhtml` = `message/rfc822`.
