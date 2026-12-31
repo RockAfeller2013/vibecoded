@@ -4,6 +4,8 @@ A frontend-only documentation wiki. It displays Markdown, MHT and video files in
 
 > **Warning:** A GitHub Pages site from a public repository is visible to everyone, and so are the repository files. Never commit passwords, keys, tokens, patient or customer data, or confidential company information. Check screenshots, recordings and MHT files before you push them.
 
+![Uploading image.png…]()
+
 ## Features
 
 - Markdown pages with Mermaid diagrams
